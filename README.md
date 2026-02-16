@@ -8,7 +8,7 @@ Spring Boot REST microservice with H2 in-memory database and Swagger (Springdoc 
 - Swagger UI for API docs
 
 ## Tech Stack
-- Java 17
+- Java 21
 - Spring Boot
 - Spring Web
 - Spring Data JPA
